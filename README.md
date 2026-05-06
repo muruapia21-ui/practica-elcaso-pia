@@ -4,5 +4,5 @@ Un viernes Tomás se quedó después de clases para terminar un dibujo. Cuando i
 
 Intrigado, empujó la puerta. Dentro la luz estaba apagada, pero la luna entraba por los ventanales iluminando los lomos polvorientos. Se acercó y, para su sorpresa, un libro rojo se abrió solo en una de las mesas.
 
-Tomás dudó un momento, pero se acercó al libro. Cuando lo tocó, las páginas empezaron a moverse solas. Sintió un poco de miedo, pero igual empezó a leer en voz baja.
 Al recogerlo, notó que el libro no tenía título. Cuando lo abrió, las páginas comenzaron a escribirse solas, mostrando una historia… su propia historia.
+Desde ese día, Tomás no volvió a quedarse solo en la escuela. Pero cada vez que pasaba frente a la biblioteca, sentía que los libros lo observaban en silencio.
